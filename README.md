@@ -124,6 +124,10 @@ The ten independent technology demonstrations form a complete documented referen
 
 - [Building LLM](https://github.com/lucalullo/building-llm)
 
+## License
+
+This project is licensed under the [MIT License](LICENSE). Third-party datasets, models and dependencies remain subject to their own terms.
+
 ## Author
 
 Created by [Luca Lullo](https://github.com/lucalullo).
